@@ -1,8 +1,8 @@
 # Smart Attendance Tracker — CSE101 Capstone Mini-Project
 
 **Course:** Programming for Problem Solving Using Python (CSE101)  
-**Student:** Aditya Kumar  
-**Branch/Section:** CSE Core, Section D  
+**Student:** ashish vats 
+**Branch/Section:** CSE aim;, Section D  
 **University:** K.R. Mangalam University  
 **Project:** Smart Attendance Tracker
 
