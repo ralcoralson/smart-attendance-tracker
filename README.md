@@ -2,7 +2,7 @@
 
 **Course:** Programming for Problem Solving Using Python (CSE101)  
 **Student:** ashish vats 
-**Branch/Section:** CSE aim;, Section D  
+**Branch/Section:** CSE aiml;, Section D  
 **University:** K.R. Mangalam University  
 **Project:** Smart Attendance Tracker
 
